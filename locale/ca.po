@@ -57,3 +57,23 @@ msgstr "Configuració treball"
 msgctxt "view:work.configuration:"
 msgid "Work Configuration"
 msgstr "Configuració treball"
+
+msgctxt "field:project.work,code_readonly:"
+msgid "Code Readonly"
+msgstr "Codi de només lectura"
+
+msgctxt "field:work.configuration.work_sequence,work_sequence:"
+msgid "Work Sequence"
+msgstr "Seqüència de treball"
+
+msgctxt "model:ir.message,text:msg_code_unique"
+msgid "The code of the Project Work must be unique per company."
+msgstr "El codi de la tasca del projecte ha de ser únic per empresa."
+
+msgctxt "model:work.configuration,string:"
+msgid "Work Configuration"
+msgstr "Configuració del treball"
+
+msgctxt "model:work.configuration.work_sequence,string:"
+msgid "Work Configuration Work Sequence"
+msgstr "Seqüència de treball de la configuració de treballs"
